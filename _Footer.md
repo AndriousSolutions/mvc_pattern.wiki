@@ -1,1 +1,1 @@
-# Click or tap on 'MVC' above and you'll be redirected to medium.com
+# Click or tap above to be redirected to document.
